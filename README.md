@@ -2,6 +2,8 @@
 
 A dark theme for [VS Code](vscode/README.md) and [Zed](zed/README.md): One Dark syntax colors on a neutral graphite background, inside the look of JetBrains' Islands Dark.
 
+![Python code in One Dark Graphite, in VS Code](vscode/screenshots/python.png)
+
 ## How it works
 
 Both themes are generated from one file, `spec/palette.json`. Don't edit the files in `themes/` by hand.
