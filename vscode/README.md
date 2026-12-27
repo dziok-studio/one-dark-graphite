@@ -11,12 +11,12 @@ Install the extension, then pick **One Dark Graphite** in *Preferences: Color Th
 
 ## Recommended settings
 
-A theme can't change the layout or fonts. The rounded islands with gaps between them come from a new, experimental VS Code layout. If you don't see them, turn on `modernUI` as below. The font is [JetBrains Mono](https://www.jetbrains.com/lp/mono/):
+A theme can't change the layout or fonts. The rounded islands with gaps between them come from a new, experimental VS Code layout. If you don't see them, turn on `modernUI` as below. The font is [JetBrainsMono Nerd Font](https://www.nerdfonts.com/font-downloads):
 
 ```jsonc
 {
   "workbench.experimental.modernUI": true,
-  "editor.fontFamily": "'JetBrains Mono', monospace",
+  "editor.fontFamily": "'JetBrainsMono Nerd Font', monospace",
   "editor.fontSize": 15,
   "editor.lineHeight": 1.2,
   "editor.fontLigatures": true

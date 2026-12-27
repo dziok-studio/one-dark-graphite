@@ -34,6 +34,8 @@ const CASES = [
     ["string", "purple", "italic"], ["`a", "green"], ["${", "red"], ["b", "fg"], ["c", "purple", "italic"], ["// c", "comment", "italic"]],
   ["source.rust", "fn f(n: i32, b: bool) { 1; }", ["i32", "yellow"], ["bool", "yellow"], [";", "fg"]],
   ["source.go", "func f(n int) {}", ["int", "purple"]],
+  ["source.ruby", "MAX = 1; x = :sym", ["MAX", "orange"], ["x", "fg"], ["sym", "cyan"]],
+  ["source.ruby", "a.each { |part| part }", ["part", "orange"]],
   ["source.java", "class A { int n = 1; void f() { int y = 1; } }", ["n = 1", "red"], ["y", "fg"]],
   ["source.cpp", "#define MAX 1", ["MAX", "orange"]],
   ["source.css", ".cls { width: 10px; }", ["cls", "orange-css"], ["width", "fg"], ["10", "orange"], [";", "fg"]],

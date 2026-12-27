@@ -390,6 +390,7 @@ TOKEN_RULES = [
     ('Numbers, constants', 'constant', ["constant", "constant.numeric", "constant.language", "constant.other", "support.constant", "variable.other.constant.static", "variable.other.enummember", "entity.name.constant", "constant.other.symbol", "constant.language.boolean", "constant.language.null", "constant.other.caps"]),
     ('C# true, false, null', 'csharp:boolean', ["constant.language.boolean.true.cs", "constant.language.boolean.false.cs", "constant.language.null.cs"]),
     ('C# accessors', 'keyword.accessor', ["storage.type.accessor"]),
+    ('Ruby constants', 'constant', ["variable.other.constant.ruby"]),
     ('Ruby symbols', 'symbol', ["constant.other.symbol.ruby", "constant.language.symbol"]),
     ('Functions', 'function', ["entity.name.function", "meta.function-call entity.name.function", "support.function", "meta.function-call.generic", "variable.function", "entity.name.method", "meta.method-call entity.name.function", "entity.name.function.macro", "support.function.macro", "entity.name.function.preprocessor", "support.function.builtin", "entity.name.command"]),
     ('Shell external commands', 'function.call', ["source.shell support.function", "source.shell entity.name.command", "source.fish support.function"]),
@@ -405,7 +406,7 @@ TOKEN_RULES = [
     ('Fields, properties, members', 'field', ["variable.other.property", "variable.other.object.property", "support.variable.property", "variable.other.member", "entity.name.variable.field", "entity.name.variable.property", "meta.property.object", "variable.other.field", "entity.name.variable.member", "variable.object.property", "meta.attribute.python", "meta.class.body.java variable.other.definition.java"]),
     ('Global / special variables', 'variable.global', ["variable.other.global", "variable.other.readwrite.global", "variable.other.readwrite.instance", "variable.other.readwrite.class", "variable.other.normal.shell", "variable.other.special", "punctuation.definition.variable"]),
     ('Variables', 'variable', ["variable", "variable.other.readwrite", "variable.other.object", "entity.name.variable", "meta.definition.variable", "meta.method.body.java variable.other.definition.java"]),
-    ('Parameters', 'parameter', ["variable.parameter", "meta.parameter", "entity.name.variable.parameter", "variable.parameter.function", "meta.function.parameters variable"]),
+    ('Parameters', 'parameter', ["variable.parameter", "meta.parameter", "entity.name.variable.parameter", "variable.parameter.function", "meta.function.parameters variable", "variable.other.block.ruby"]),
     ('Named / keyword arguments', 'argument.named', ["variable.parameter.function-call.python", "entity.name.variable.argument", "variable.other.named-argument"]),
     ('Labels', 'label', ["entity.name.label", "punctuation.definition.label"]),
     ('Java labels', 'java:label', ["entity.name.label.java"]),
@@ -432,10 +433,10 @@ TOKEN_RULES = [
     ('SCSS mixins', 'css.mixin', ["entity.name.function.mixin", "support.function.name.sass"]),
     ('JSON keys', 'data.key', ["support.type.property-name.json", "support.type.property-name.jsonc", "support.type.property-name.json5", "string.json support.type.property-name"]),
     ('JSON keywords', 'boolean', ["constant.language.json"]),
-    ('YAML / TOML keys', 'data.key', ["entity.name.tag.yaml", "support.type.property-name.toml", "keyword.key.toml", "support.type.property-name.table.toml", "variable.other.key.toml"]),
+    ('YAML / TOML keys', 'data.key', ["entity.name.tag.yaml", "support.type.property-name.toml", "keyword.key.toml", "variable.other.key.toml"]),
     ('YAML values', 'string', ["string.unquoted.plain.out.yaml", "string.unquoted.block.yaml"]),
     ('YAML anchors', 'data.anchor', ["entity.name.type.anchor.yaml", "variable.other.anchor.yaml", "variable.other.alias.yaml", "punctuation.definition.anchor.yaml", "punctuation.definition.alias.yaml"]),
-    ('INI sections', 'data.section', ["entity.name.section.group-title.ini", "punctuation.definition.entity.ini", "entity.name.section.toml", "support.type.property-name.table"]),
+    ('INI sections', 'data.section', ["entity.name.section.group-title.ini", "punctuation.definition.entity.ini", "entity.name.section.toml", "support.type.property-name.table", "support.type.property-name.array.toml"]),
     ('Properties / INI keys', 'data.key.properties', ["keyword.other.definition.ini", "support.type.property-name.ini", "support.type.property-name.properties", "entity.name.key"]),
     ('Dockerfile instructions', 'dockerfile:keyword', ["keyword.other.special-method.dockerfile", "keyword.control.dockerfile"]),
     ('Gitignore', 'data.negation', ["keyword.operator.negation.ignore", "keyword.negation.ignore"]),
@@ -536,10 +537,28 @@ SEMANTIC = {
     "operator": "operator",
     "lifetime": "lifetime",
     "*.deprecated": "deprecated",
+    "const": "constant",  # rust-analyzer; it declares const as a kind of variable
+    "variable.readonly:go": "constant",  # gopls: constants, true, false, nil
+    "string.format:go": "string.escape",  # gopls: %s, %d; same as without it
+    # Pylance; on a tie the later rule wins, so decorators come after builtins
+    "variable.readonly:python": "constant",
+    "builtinConstant:python": "constant",
+    "variable.classMember:python": "property",
+    "class.builtin:python": "python:builtin",
+    "function.builtin:python": "python:builtin",
+    "class.decorator:python": "python:annotation",
+    "function.decorator:python": "python:annotation",
+    # Ruby LSP: module names, and self as a kind of variable
+    "namespace:ruby": "type",
+    "variable.defaultLibrary:ruby": "keyword.self",
+    "variable.defaultLibrary:erb": "keyword.self",
+    "tomlTableKey": "data.key",
+    "tomlArrayKey": "data.key",
     # C# (Roslyn)
     "constant": "constant",
     "constant.static": "constant",  # const fields; a constant is also a "variable", so variable.static would win
     "macro:csharp": "preprocessor",  # #if, #region and the like
+    "markupAttributeValue": "string",  # Razor; the C# extension maps it to HTML entities
     "delegate": "type",  # the C# extension declares it as a kind of method
     "punctuation:csharp": "punctuation.semicolon",  # one token type for ; , : and brackets
     "constantName": "constant",

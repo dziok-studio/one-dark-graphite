@@ -2,7 +2,7 @@
   "name": "one-dark-graphite",
   "displayName": "One Dark Graphite",
   "description": "One Dark syntax colors on a neutral graphite background, in the style of JetBrains' Islands Dark",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "dziok-studio",
   "author": { "name": "Dziok Studio", "email": "info@dziok.studio" },
   "repository": { "type": "git", "url": "https://github.com/dziok-studio/one-dark-graphite.git", "directory": "vscode" },

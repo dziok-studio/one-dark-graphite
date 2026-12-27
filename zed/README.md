@@ -6,11 +6,11 @@ Install the extension, then pick **One Dark Graphite** with *theme selector: tog
 
 ## Recommended settings
 
-A theme can't set fonts. The look it was made for uses [JetBrains Mono](https://www.jetbrains.com/lp/mono/), with brackets colored by nesting depth:
+A theme can't set fonts. The look it was made for uses [JetBrainsMono Nerd Font](https://www.nerdfonts.com/font-downloads), with brackets colored by nesting depth:
 
 ```jsonc
 {
-  "buffer_font_family": "JetBrains Mono",
+  "buffer_font_family": "JetBrainsMono Nerd Font",
   "buffer_font_size": 15,
   "buffer_line_height": { "custom": 1.2 },
   "colorize_brackets": true

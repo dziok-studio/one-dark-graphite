@@ -633,6 +633,111 @@
       "strikethrough": true,
       "underline": false
     },
+    "const": {
+      "foreground": "#d19a66",
+      "italic": false,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "variable.readonly:go": {
+      "foreground": "#d19a66",
+      "italic": false,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "string.format:go": {
+      "foreground": "#56b6c2",
+      "italic": false,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "variable.readonly:python": {
+      "foreground": "#d19a66",
+      "italic": false,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "builtinConstant:python": {
+      "foreground": "#d19a66",
+      "italic": false,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "variable.classMember:python": {
+      "foreground": "#e06c75",
+      "italic": false,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "class.builtin:python": {
+      "foreground": "#56b6c2",
+      "italic": false,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "function.builtin:python": {
+      "foreground": "#56b6c2",
+      "italic": false,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "class.decorator:python": {
+      "foreground": "#e5c07b",
+      "italic": false,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "function.decorator:python": {
+      "foreground": "#e5c07b",
+      "italic": false,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "namespace:ruby": {
+      "foreground": "#e5c07b",
+      "italic": false,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "variable.defaultLibrary:ruby": {
+      "foreground": "#c678dd",
+      "italic": true,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "variable.defaultLibrary:erb": {
+      "foreground": "#c678dd",
+      "italic": true,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "tomlTableKey": {
+      "foreground": "#e06c75",
+      "italic": false,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "tomlArrayKey": {
+      "foreground": "#e06c75",
+      "italic": false,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
     "constant": {
       "foreground": "#d19a66",
       "italic": false,
@@ -650,6 +755,13 @@
     "macro:csharp": {
       "foreground": "#c678dd",
       "italic": true,
+      "bold": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    "markupAttributeValue": {
+      "foreground": "#98c379",
+      "italic": false,
       "bold": false,
       "strikethrough": false,
       "underline": false
@@ -1242,6 +1354,16 @@
       }
     },
     {
+      "name": "Ruby constants",
+      "scope": [
+        "variable.other.constant.ruby"
+      ],
+      "settings": {
+        "foreground": "#d19a66",
+        "fontStyle": ""
+      }
+    },
+    {
       "name": "Ruby symbols",
       "scope": [
         "constant.other.symbol.ruby",
@@ -1471,7 +1593,8 @@
         "meta.parameter",
         "entity.name.variable.parameter",
         "variable.parameter.function",
-        "meta.function.parameters variable"
+        "meta.function.parameters variable",
+        "variable.other.block.ruby"
       ],
       "settings": {
         "foreground": "#d19a66",
@@ -1786,7 +1909,6 @@
         "entity.name.tag.yaml",
         "support.type.property-name.toml",
         "keyword.key.toml",
-        "support.type.property-name.table.toml",
         "variable.other.key.toml"
       ],
       "settings": {
@@ -1825,7 +1947,8 @@
         "entity.name.section.group-title.ini",
         "punctuation.definition.entity.ini",
         "entity.name.section.toml",
-        "support.type.property-name.table"
+        "support.type.property-name.table",
+        "support.type.property-name.array.toml"
       ],
       "settings": {
         "foreground": "#c678dd",
