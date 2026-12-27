@@ -188,7 +188,7 @@ Everything else listed in a `$derived` array exists because Rider defines nothin
 |---|---|---|---|
 | JetBrains Rider | source | `../jetbrains/` | One Dark Darker editor scheme plus the stock Islands Dark UI |
 | VS Code / VSCodium | done (generated) | `../vscode/` | `vscode/build.py`; see `targets/vscode.md` |
-| Zed | generated, visual check pending | `../zed/` | `zed/build.py`; see `targets/zed.md` |
+| Zed | done (generated), not in its store yet | `../zed/` | `zed/build.py`; see `targets/zed.md` |
 
 Suggested target types and which sections each needs:
 
