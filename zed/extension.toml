@@ -1,0 +1,7 @@
+id = "one-dark-graphite-theme"
+name = "One Dark Graphite"
+version = "1.0.0"
+schema_version = 1
+authors = ["Dziok Studio <info@dziok.studio>"]
+description = "One Dark syntax colors on a neutral graphite background, in the style of JetBrains' Islands Dark"
+repository = "https://github.com/dziok-studio/one-dark-graphite"

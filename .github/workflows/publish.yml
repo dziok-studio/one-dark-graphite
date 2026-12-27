@@ -1,0 +1,24 @@
+name: Publish to VS Code Marketplace
+
+# Started by hand: Actions > Publish to VS Code Marketplace > Run workflow.
+# The Marketplace's Trusted Publishing policy names this file, so renaming it breaks publishing.
+on: workflow_dispatch
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: python3 spec/resolve.py --check
+      - run: python3 spec/check_jetbrains.py
+      - run: python3 vscode/build.py --check
+      - run: npx --yes @vscode/vsce@4.1.1 publish --oidc
+        working-directory: vscode
