@@ -2,7 +2,19 @@
 
 One Dark syntax colors on a neutral graphite background, with the interface colors of JetBrains' Islands Dark. For Zed.
 
+![Python code in One Dark Graphite](https://raw.githubusercontent.com/dziok-studio/one-dark-graphite/main/zed/screenshots/python.png)
+
 Install the extension, then pick **One Dark Graphite** with *theme selector: toggle*.
+
+## Screenshots
+
+Taken with all the settings below.
+
+![TypeScript code in One Dark Graphite](https://raw.githubusercontent.com/dziok-studio/one-dark-graphite/main/zed/screenshots/typescript.png)
+
+![C# code in One Dark Graphite](https://raw.githubusercontent.com/dziok-studio/one-dark-graphite/main/zed/screenshots/csharp.png)
+
+![Go code in One Dark Graphite](https://raw.githubusercontent.com/dziok-studio/one-dark-graphite/main/zed/screenshots/go.png)
 
 ## Recommended settings
 

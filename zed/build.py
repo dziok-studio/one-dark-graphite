@@ -267,13 +267,13 @@ SYNTAX = {
     "punctuation.embedded.markup": "md.code",
     "punctuation.list_marker": "md.list.marker",
     "punctuation.markup": "md.table.separator",
-    "punctuation.special": "string.interpolation",
+    "punctuation.special": "operator",  # TypeScript's type colons share it with ${ }
     "selector": "css.selector.tag",
     "selector.class": "css.selector.class",
     "selector.id": "css.selector.id",
     "selector.pseudo": "css.selector.pseudo",
     "string": "string",
-    "string.doc": "comment",
+    "string.doc": "string",  # Python docstrings, green in Rider without its Python plugin
     "string.escape": "string.escape",
     "string.regex": "regex",
     "string.regexp": "regex",
@@ -301,6 +301,8 @@ SYNTAX = {
     "variable.jsdoc": "comment.doc.value",
     "variable.parameter": "parameter",
     "variable.special": "keyword.self",
+    "variable.special.class": "field",  # Ruby's @@name and @name
+    "variable.special.instance": "field",
     "variant": "enum.member",
     "keyword.modifier": "keyword",
 }

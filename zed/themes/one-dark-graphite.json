@@ -507,7 +507,7 @@
             "font_style": "normal"
           },
           "punctuation.special": {
-            "color": "#e06c75",
+            "color": "#56b6c2",
             "font_style": "normal"
           },
           "selector": {
@@ -531,8 +531,8 @@
             "font_style": "normal"
           },
           "string.doc": {
-            "color": "#7f848e",
-            "font_style": "italic"
+            "color": "#98c379",
+            "font_style": "normal"
           },
           "string.escape": {
             "color": "#56b6c2",
@@ -641,6 +641,14 @@
           "variable.special": {
             "color": "#c678dd",
             "font_style": "italic"
+          },
+          "variable.special.class": {
+            "color": "#e06c75",
+            "font_style": "normal"
+          },
+          "variable.special.instance": {
+            "color": "#e06c75",
+            "font_style": "normal"
           },
           "variant": {
             "color": "#d19a66",
